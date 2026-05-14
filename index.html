@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy – BM Bastha</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet"/>
+  <style>
+    :root {
+      --gold:    #C8A35A;
+      --dark:    #1A1208;
+      --cream:   #FAF6EE;
+      --warm:    #F0E8D5;
+      --text:    #2E2008;
+      --muted:   #7A6A4A;
+      --accent:  #8B3A18;
+      --border:  #D4BC8A;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Source Serif 4', Georgia, serif;
+      background: var(--cream);
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.85;
+    }
+
+    /* ── Header ── */
+    header {
+      background: var(--dark);
+      padding: 48px 24px 40px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    header::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 80% 60% at 50% 0%, #3D2200 0%, transparent 70%);
+    }
+    .header-badge {
+      display: inline-block;
+      font-family: 'Source Serif 4', serif;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 6px 20px;
+      margin-bottom: 24px;
+      position: relative;
+    }
+    header h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(2.4rem, 6vw, 4rem);
+      font-weight: 900;
+      color: #fff;
+      line-height: 1.1;
+      position: relative;
+      letter-spacing: -1px;
+    }
+    header h1 span { color: var(--gold); }
+    header p.tagline {
+      color: #B0A080;
+      font-size: 14px;
+      margin-top: 12px;
+      letter-spacing: 1px;
+      position: relative;
+    }
+    .divider-gold {
+      width: 60px;
+      height: 2px;
+      background: var(--gold);
+      margin: 20px auto 0;
+      position: relative;
+    }
+
+    /* ── Layout ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ── Meta bar ── */
+    .meta-bar {
+      background: var(--warm);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 0;
+    }
+    .meta-bar .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      align-items: center;
+    }
+    .meta-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .meta-item strong { color: var(--text); }
+    .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--border); }
+
+    /* ── Intro ── */
+    .intro {
+      padding: 56px 0 0;
+    }
+    .intro-box {
+      background: linear-gradient(135deg, #FFF8EC 0%, #FFF3E0 100%);
+      border-left: 4px solid var(--gold);
+      border-radius: 0 8px 8px 0;
+      padding: 28px 32px;
+      margin-bottom: 40px;
+      box-shadow: 0 2px 16px rgba(200,163,90,0.08);
+    }
+    .intro-box p { font-size: 15.5px; color: var(--text); font-weight: 300; }
+    .intro-box p strong { font-weight: 600; color: var(--accent); }
+
+    /* ── Sections ── */
+    .policy-section {
+      padding: 44px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .policy-section:last-of-type { border-bottom: none; }
+
+    .section-number {
+      font-family: 'Playfair Display', serif;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 20px;
+      line-height: 1.25;
+    }
+    .section-title::after {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 2px;
+      background: var(--gold);
+      margin-top: 10px;
+    }
+
+    p { margin-bottom: 16px; font-weight: 300; font-size: 15.5px; }
+    p:last-child { margin-bottom: 0; }
+
+    /* ── Policy List ── */
+    .policy-list {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+    .policy-list li {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      margin-bottom: 14px;
+      font-size: 15px;
+      font-weight: 300;
+    }
+    .policy-list li::before {
+      content: '▸';
+      color: var(--gold);
+      font-size: 14px;
+      margin-top: 3px;
+      flex-shrink: 0;
+    }
+
+    /* ── Return Policy Box ── */
+    .return-box {
+      background: var(--dark);
+      color: #fff;
+      border-radius: 10px;
+      padding: 36px 36px 32px;
+      margin: 28px 0;
+      position: relative;
+      overflow: hidden;
+    }
+    .return-box::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 200px; height: 200px;
+      background: radial-gradient(circle, rgba(200,163,90,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .return-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      color: var(--gold);
+      margin-bottom: 20px;
+      letter-spacing: 0.5px;
+    }
+    .return-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    .return-card {
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(200,163,90,0.25);
+      border-radius: 8px;
+      padding: 18px 20px;
+    }
+    .return-card .label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold);
+      margin-bottom: 8px;
+      font-weight: 600;
+    }
+    .return-card p {
+      font-size: 14px;
+      color: #D4C8A8;
+      margin: 0;
+      line-height: 1.65;
+    }
+    .return-note {
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(200,163,90,0.2);
+      font-size: 13px;
+      color: #9A8C6A;
+      font-style: italic;
+    }
+
+    /* ── Highlight ── */
+    .highlight-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 24px 0;
+    }
+    .highlight-chip {
+      background: var(--warm);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 12px 18px;
+      font-size: 13.5px;
+      color: var(--text);
+      font-weight: 400;
+      flex: 1 1 180px;
+    }
+    .highlight-chip strong {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 15px;
+      color: var(--accent);
+      margin-bottom: 2px;
+    }
+
+    /* ── Contact ── */
+    .contact-box {
+      background: linear-gradient(135deg, var(--warm), #FFF8EC);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 36px;
+      margin-top: 28px;
+    }
+    .contact-box h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      color: var(--dark);
+      margin-bottom: 18px;
+    }
+    .contact-row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      margin-bottom: 12px;
+      font-size: 14.5px;
+    }
+    .contact-icon {
+      width: 34px; height: 34px;
+      background: var(--gold);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+    }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--dark);
+      color: #7A6A4A;
+      text-align: center;
+      padding: 36px 24px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+    footer strong { color: var(--gold); }
+    footer p { margin-bottom: 6px; color: inherit; font-size: 13px; }
+
+    @media (max-width: 560px) {
+      .return-grid { grid-template-columns: 1fr; }
+      .intro-box { padding: 20px; }
+      .contact-box { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════ HEADER ══════════ -->
+<header>
+  <div class="header-badge">Privacy Policy</div>
+  <h1>BM <span>Bastha</span></h1>
+  <p class="tagline">Rice Bag Delivery Service &nbsp;·&nbsp; Trusted Quality at Your Door</p>
+  <div class="divider-gold"></div>
+</header>
+
+<!-- Meta bar -->
+<div class="meta-bar">
+  <div class="container">
+    <div class="meta-item">📅 <span><strong>Effective Date:</strong> June 1, 2025</span></div>
+    <div class="dot"></div>
+    <div class="meta-item">🔄 <span><strong>Last Updated:</strong> May 2025</span></div>
+    <div class="dot"></div>
+    <div class="meta-item">📦 <span><strong>Service:</strong> Rice Bag Delivery</span></div>
+  </div>
+</div>
+
+<!-- ══════════ MAIN CONTENT ══════════ -->
+<main class="container">
+
+  <!-- Intro -->
+  <div class="intro">
+    <div class="intro-box">
+      <p>
+        Welcome to <strong>BM Bastha</strong>. We are committed to protecting your privacy and ensuring a safe, transparent experience when using our rice bag delivery application. This Privacy Policy explains how we collect, use, and safeguard your personal information in accordance with applicable data protection laws. By using the BM Bastha app, you agree to the practices described herein.
+      </p>
+    </div>
+  </div>
+
+  <!-- 1. Information We Collect -->
+  <div class="policy-section">
+    <div class="section-number">Section 01</div>
+    <h2 class="section-title">Information We Collect</h2>
+    <p>To provide you with seamless rice bag delivery services, BM Bastha collects the following categories of information:</p>
+    <ul class="policy-list">
+      <li><strong>Personal Identification:</strong> Full name, email address, mobile number, and delivery address.</li>
+      <li><strong>Order Information:</strong> Details of rice bag orders including quantity, product type, and preferred delivery time.</li>
+      <li><strong>Payment Information:</strong> Transaction details processed through secure third-party payment gateways. We do not store your complete card details on our servers.</li>
+      <li><strong>Device & Usage Data:</strong> Device type, operating system, app version, IP address, and usage patterns to improve our services.</li>
+      <li><strong>Location Data:</strong> With your permission, we collect real-time location to facilitate accurate and timely delivery.</li>
+    </ul>
+  </div>
+
+  <!-- 2. How We Use Your Information -->
+  <div class="policy-section">
+    <div class="section-number">Section 02</div>
+    <h2 class="section-title">How We Use Your Information</h2>
+    <p>BM Bastha uses collected information exclusively to operate and improve our delivery services:</p>
+    <ul class="policy-list">
+      <li>Processing and fulfilling your rice bag orders accurately and on time.</li>
+      <li>Communicating order status, delivery updates, and important service notifications.</li>
+      <li>Providing customer support and resolving disputes, including return requests.</li>
+      <li>Personalising your experience and recommending relevant products.</li>
+      <li>Ensuring platform security and preventing fraudulent transactions.</li>
+      <li>Complying with legal obligations and regulatory requirements.</li>
+    </ul>
+    <p>We do <strong>not</strong> sell, rent, or trade your personal information to any third parties for marketing purposes.</p>
+  </div>
+
+  <!-- 3. Return & Refund Policy -->
+  <div class="policy-section">
+    <div class="section-number">Section 03</div>
+    <h2 class="section-title">Return &amp; Refund Policy</h2>
+    <p>We strive to deliver the highest quality rice products. In the event of a genuine concern with your order, our Return &amp; Refund Policy is as follows:</p>
+
+    <div class="return-box">
+      <h3>📦 Return Conditions &amp; Timeline</h3>
+      <div class="return-grid">
+        <div class="return-card">
+          <div class="label">Return Window</div>
+          <p>Returns are accepted within <strong>2 to 3 days</strong> from the date of delivery only.</p>
+        </div>
+        <div class="return-card">
+          <div class="label">Eligible Condition</div>
+          <p>The rice bag must be <strong>unopened and unused</strong>. Once the rice bag seal is broken or rice has been used, returns will not be accepted under any circumstances.</p>
+        </div>
+        <div class="return-card">
+          <div class="label">Return Initiation</div>
+          <p>Contact our support team within the return window via the app or helpline to raise a return request.</p>
+        </div>
+        <div class="return-card">
+          <div class="label">Inspection &amp; Pickup</div>
+          <p>Our delivery partner will inspect the item at pickup. Items that fail inspection will be returned to the customer.</p>
+        </div>
+      </div>
+      <div class="return-note">
+        ⚠️ <strong>Important:</strong> No return or refund will be processed if the rice has been used, the bag is partially consumed, or the original packaging has been tampered with or damaged by the customer.
+      </div>
+    </div>
+
+    <div class="highlight-row">
+      <div class="highlight-chip"><strong>Refund Timeline</strong>3–7 business days after return approval</div>
+      <div class="highlight-chip"><strong>Refund Method</strong>Original payment mode (UPI, bank, card)</div>
+      <div class="highlight-chip"><strong>Damaged in Transit</strong>Report within 24 hours of delivery</div>
+    </div>
+
+    <p>For deliveries that arrive damaged or incorrect due to our error, a full refund or free replacement will be offered, subject to photographic evidence submitted within 24 hours of delivery.</p>
+  </div>
+
+  <!-- 4. Data Sharing -->
+  <div class="policy-section">
+    <div class="section-number">Section 04</div>
+    <h2 class="section-title">Data Sharing &amp; Third Parties</h2>
+    <p>BM Bastha shares your data only with trusted partners required to operate our service:</p>
+    <ul class="policy-list">
+      <li><strong>Delivery Partners:</strong> Name and delivery address are shared with logistics partners solely for order fulfilment.</li>
+      <li><strong>Payment Processors:</strong> Secure payment gateways to process transactions. These providers are PCI-DSS compliant.</li>
+      <li><strong>Cloud Services:</strong> Secure servers for data hosting and application infrastructure.</li>
+      <li><strong>Legal Authorities:</strong> When required by law, court order, or to protect the rights and safety of our users.</li>
+    </ul>
+    <p>All third-party partners are contractually obligated to protect your data and use it only for the purposes specified.</p>
+  </div>
+
+  <!-- 5. Data Retention -->
+  <div class="policy-section">
+    <div class="section-number">Section 05</div>
+    <h2 class="section-title">Data Retention</h2>
+    <p>We retain your personal data for as long as your account remains active or as necessary to provide services. Order records are retained for up to <strong>3 years</strong> for accounting and legal compliance purposes. You may request deletion of your account and associated data at any time by contacting our support team.</p>
+    <p>Upon deletion request, personal data will be permanently removed within 30 days, except where retention is required by applicable law.</p>
+  </div>
+
+  <!-- 6. Data Security -->
+  <div class="policy-section">
+    <div class="section-number">Section 06</div>
+    <h2 class="section-title">Data Security</h2>
+    <p>BM Bastha implements industry-standard security measures to protect your information:</p>
+    <ul class="policy-list">
+      <li>End-to-end encryption (TLS/SSL) for all data transmitted through our app.</li>
+      <li>Secure, encrypted storage for all personal and payment-related data.</li>
+      <li>Regular security audits and vulnerability assessments.</li>
+      <li>Restricted employee access to personal data on a need-to-know basis.</li>
+    </ul>
+    <p>While we take every reasonable precaution, no digital system can be guaranteed 100% secure. We encourage you to use strong passwords and keep your account credentials confidential.</p>
+  </div>
+
+  <!-- 7. Your Rights -->
+  <div class="policy-section">
+    <div class="section-number">Section 07</div>
+    <h2 class="section-title">Your Rights</h2>
+    <p>As a user of BM Bastha, you have the following rights regarding your personal data:</p>
+    <ul class="policy-list">
+      <li><strong>Right to Access:</strong> Request a copy of the personal data we hold about you.</li>
+      <li><strong>Right to Correction:</strong> Request correction of inaccurate or incomplete data.</li>
+      <li><strong>Right to Deletion:</strong> Request deletion of your account and personal data.</li>
+      <li><strong>Right to Withdraw Consent:</strong> Withdraw consent for location tracking or marketing communications at any time via app settings.</li>
+      <li><strong>Right to Grievance Redressal:</strong> Lodge a complaint with our Data Protection Officer if you believe your data has been misused.</li>
+    </ul>
+  </div>
+
+  <!-- 8. Children's Privacy -->
+  <div class="policy-section">
+    <div class="section-number">Section 08</div>
+    <h2 class="section-title">Children's Privacy</h2>
+    <p>BM Bastha's services are intended for users aged <strong>18 years and above</strong>. We do not knowingly collect personal information from children under 18. If we become aware that a minor has provided us with personal data, we will delete it promptly. Parents or guardians who believe their child has submitted personal information should contact us immediately.</p>
+  </div>
+
+  <!-- 9. Changes to Policy -->
+  <div class="policy-section">
+    <div class="section-number">Section 09</div>
+    <h2 class="section-title">Changes to This Privacy Policy</h2>
+    <p>BM Bastha reserves the right to update this Privacy Policy at any time to reflect changes in our services, technology, or applicable laws. When we make significant changes, we will notify users through the app or via email. Continued use of the app after changes constitutes acceptance of the revised policy. We encourage you to review this page periodically.</p>
+  </div>
+
+  <!-- 10. Contact -->
+  <div class="policy-section">
+    <div class="section-number">Section 10</div>
+    <h2 class="section-title">Contact &amp; Grievance Officer</h2>
+    <p>For any questions, concerns, or requests regarding this Privacy Policy or your personal data, please reach out to us:</p>
+
+    <div class="contact-box">
+      <h3>BM Bastha – Customer &amp; Privacy Support</h3>
+      <div class="contact-row">
+        <div class="contact-icon">🏢</div>
+        <span><strong>BM Bastha</strong> – Rice Bag Delivery Service, Andhra Pradesh, India</span>
+      </div>
+      <div class="contact-row">
+        <div class="contact-icon">✉️</div>
+        <span>support@bmbastha.com</span>
+      </div>
+      <div class="contact-row">
+        <div class="contact-icon">📞</div>
+        <span>Customer Helpline: Available via the BM Bastha app</span>
+      </div>
+      <div class="contact-row">
+        <div class="contact-icon">⏰</div>
+        <span>Response Time: Within 2 business days</span>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<!-- ══════════ FOOTER ══════════ -->
+<footer>
+  <p><strong>BM Bastha</strong> — Premium Rice Bag Delivery</p>
+  <p>© 2025 BM Bastha. All Rights Reserved.</p>
+  <p style="margin-top:10px; font-size:12px;">This Privacy Policy is effective as of June 1, 2025 and governs all users of the BM Bastha mobile application.</p>
+</footer>
+
+</body>
+</html>
